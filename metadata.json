@@ -1,0 +1,8 @@
+{
+  "name": "Remix: My Closet - Final Step",
+  "description": "Premium, highly interactive Vietnamese Backend Authentication Cheat Sheet & Playgrounds covering Cookie/Session, Password Hashing/Salting, JWT, OAuth 2.0, and SSO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
